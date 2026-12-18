@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "name": "Opening roar",
+      "energy": 10,
+      "singalong": 9,
+      "lines": 4,
+      "bpm": 132
+    },
+    {
+      "name": "Scarf sway",
+      "energy": 6,
+      "singalong": 10,
+      "lines": 6,
+      "bpm": 84
+    },
+    {
+      "name": "Derby classic",
+      "energy": 9,
+      "singalong": 8,
+      "lines": 12,
+      "bpm": 118
+    },
+    {
+      "name": "Last-minute push",
+      "energy": 10,
+      "singalong": 7,
+      "lines": 3,
+      "bpm": 145
+    }
+  ]
+}
