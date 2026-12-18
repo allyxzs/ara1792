@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$RAIZ"
+if [ -x bin/.ara1792-bin ]; then exec bin/.ara1792-bin "$@"; fi
+exec go run . "$@"
